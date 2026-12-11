@@ -2,7 +2,7 @@
 
 Panduan tertulis pendamping tutorial YouTube channel **Bu Ah**: membuat logo usaha pakai AI, gratis, dari HP saja — tanpa desainer, tanpa laptop.
 
-Video: (menyusul)
+Video: https://youtu.be/1DIkYqt7ugE
 
 ## Isi repo
 
